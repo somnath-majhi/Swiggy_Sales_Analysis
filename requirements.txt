@@ -1,0 +1,11 @@
+# Swiggy Sales Analysis - Python Dependencies
+# Install all with: pip install -r requirements.txt
+
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.11.0
+openpyxl>=3.0.10
+jupyter>=1.0.0
+nbformat>=5.7.0
